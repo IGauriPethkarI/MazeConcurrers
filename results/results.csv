@@ -1,0 +1,9 @@
+Algorithm,Category,MetricType,Size,Instance,PathLength,EffortValue,TimeSeconds,MemoryBytes
+DFS,Search,Nodes,5,0,6,8,0.00012922286987304688,1448
+BFS,Search,Nodes,5,0,6,17,0.00015115737915039062,2544
+A*_Manhattan,Search,Nodes,5,0,6,6,0.0002467632293701172,2224
+A*_Euclidean,Search,Nodes,5,0,6,6,0.00019693374633789062,1936
+GBFS,Search,Nodes,5,0,6,6,0.000209808349609375,1936
+UCS,Search,Nodes,5,0,6,11,0.00014019012451171875,2448
+Value_Iteration,MDP,Iterations,5,0,6,21,0.07045531272888184,9912
+Policy_Iteration,MDP,Iterations,5,0,6,20,0.8193378448486328,6396
